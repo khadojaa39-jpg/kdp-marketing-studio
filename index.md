@@ -1,8 +1,8 @@
-# KDP Pinterest Agent
+KDP Marketing Studio.
 
 ## About the Application
 
-KDP Pinterest Agent is a personal tool designed to help manage and organize Pinterest content for Amazon KDP books.
+KDP Marketing Studio is a personal tool designed to help manage and organize Pinterest content for Amazon KDP books.
 
 The application helps its owner:
 
