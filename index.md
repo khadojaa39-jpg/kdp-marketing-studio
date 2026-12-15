@@ -20,3 +20,4 @@ This application is intended for personal use by its owner to promote independen
 ## Contact
 
 For questions about this application, please contact the application owner.
+[Privacy Policy](https://khadojaa39-jpg.github.io/kdp-marketing-studio/privacy-policy/)
